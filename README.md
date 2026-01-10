@@ -1,3 +1,4 @@
+mirrored on github https://github.com/DaveanandMannie/qmk_userspace
 # QMK Userspace
 
 This is a template repository which allows for an external set of QMK keymaps to be defined and compiled. This is useful for users who want to maintain their own keymaps without having to fork the main QMK repository.
